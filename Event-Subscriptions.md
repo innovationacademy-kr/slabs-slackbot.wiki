@@ -17,4 +17,5 @@
 : 당신의 앱은 유저들이 links들을 도메인에 게시할 때(5개까지) 알림을 받을 수 있습니다. 이것은 `links:read scope`와 `link_shared event` 구독을 요구합니다.
 
 # reference
-[슬랙 챗봇 만들기 [협업 메신저 끝판왕 슬랙(Slack) 7강]](https://ndb796.tistory.com/201)
+- Event Subscription 사용 예제
+: [슬랙 챗봇 만들기 [협업 메신저 끝판왕 슬랙(Slack) 7강]](https://ndb796.tistory.com/201)
