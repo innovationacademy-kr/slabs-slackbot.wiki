@@ -3,9 +3,10 @@ Welcome to the slabs-slackbot wiki!
 |주제        |페이지       |
 |--------------|------------|
 |슬랙봇 개발시작   |[wiki 정리](https://github.com/innovationacademy-kr/slabs-slackbot/wiki/%EC%8A%AC%EB%9E%99%EB%B4%87-%EA%B0%9C%EB%B0%9C-%EC%8B%9C%EC%9E%91)|
-|42 API 사용하기 |            |
-|공공 API 사용하기|            |
-|Sequelize 모델 |            |
+|42 API 사용법   |            |
+|서버 배포 툴 사용법|            |
+|공공 API 사용법  |            |
+|Sequelize 사용법|            |
 
 
 
