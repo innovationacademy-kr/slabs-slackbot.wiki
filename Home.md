@@ -1,5 +1,6 @@
-Welcome to the slabs-slackbot wiki!
-슬랙봇을 개발하기 위해 공부했던 것
+# Welcome to the slabs-slackbot wiki!  
+
+## 뚝딱 뚝딱 슬랙봇을 만들자
 |주제        |페이지       |
 |--------------|------------|
 |슬랙봇 개발시작   |[wiki 정리](https://github.com/innovationacademy-kr/slabs-slackbot/wiki/%EC%8A%AC%EB%9E%99%EB%B4%87-%EA%B0%9C%EB%B0%9C-%EC%8B%9C%EC%9E%91)|
@@ -9,7 +10,7 @@ Welcome to the slabs-slackbot wiki!
 |Sequelize 사용법|            |
 
 
-
+## 슬랙봇 초기 개발 여정
 | 날짜       | 회의록    |
 | ---------- | --------- |
 | 2021-05-03 | <a href="https://github.com/innovationacademy-kr/slabs-slackbot/wiki/2021-05-03-%ED%9A%8C%EC%9D%98%EB%A1%9D">0주차 - 1</a> |
